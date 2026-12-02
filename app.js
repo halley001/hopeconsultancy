@@ -20,6 +20,15 @@ const I18N = {
     'f.hotelCity': 'City', 'f.guests': 'Guests', 'f.checkIn': 'Check-in', 'f.checkOut': 'Check-out',
     'f.airport': 'Airport', 'f.arrival': 'Arrival date and time', 'f.flightNo': 'Flight number (optional)',
     'offices.wa': 'WhatsApp:',
+    'board.title': 'Departures', 'board.status': 'Book',
+    'board.hint': 'Tap a destination to start your request.',
+    'board.turkey': 'Turkey', 'board.turkey.type': 'Tourist & business visa',
+    'board.dubai': 'Dubai', 'board.dubai.type': 'Visit packages',
+    'board.uk': 'United Kingdom', 'board.uk.type': 'Study & scholarships',
+    'board.canada': 'Canada', 'board.canada.type': 'Visitor & work visa',
+    'board.luxembourg': 'Luxembourg', 'board.luxembourg.type': 'Work visa',
+    'board.schengen': 'Schengen', 'board.schengen.type': 'Work visa',
+    'board.belarus': 'Belarus', 'board.belarus.type': 'Work visa',
     'hero.title': 'Your journey, made effortless.',
     'hero.lead': 'Flight tickets, car rentals, study, work and visit visa assistance, and scholarship guidance – with personal support at every step.',
     'hero.cta': 'Book on WhatsApp', 'hero.secondary': 'See our services',
@@ -67,6 +76,15 @@ const I18N = {
     'f.hotelCity': 'Ville', 'f.guests': 'Personnes', 'f.checkIn': 'Arrivée', 'f.checkOut': 'Départ',
     'f.airport': 'Aéroport', 'f.arrival': "Date et heure d'arrivée", 'f.flightNo': 'Numéro de vol (facultatif)',
     'offices.wa': 'WhatsApp :',
+    'board.title': 'Départs', 'board.status': 'Réserver',
+    'board.hint': 'Touchez une destination pour commencer votre demande.',
+    'board.turkey': 'Turquie', 'board.turkey.type': 'Visa touristique & affaires',
+    'board.dubai': 'Dubaï', 'board.dubai.type': 'Forfaits visite',
+    'board.uk': 'Royaume-Uni', 'board.uk.type': 'Études & bourses',
+    'board.canada': 'Canada', 'board.canada.type': 'Visa visiteur & travail',
+    'board.luxembourg': 'Luxembourg', 'board.luxembourg.type': 'Visa de travail',
+    'board.schengen': 'Schengen', 'board.schengen.type': 'Visa de travail',
+    'board.belarus': 'Biélorussie', 'board.belarus.type': 'Visa de travail',
     'hero.title': 'Votre voyage, en toute simplicité.',
     'hero.lead': "Billets d'avion, location de voitures, assistance visa études, travail et visite, et accompagnement pour les bourses – avec un suivi personnalisé à chaque étape.",
     'hero.cta': 'Réserver sur WhatsApp', 'hero.secondary': 'Voir nos services',
@@ -119,6 +137,7 @@ function applyLang(next) {
   document.getElementById('langToggle').textContent = lang === 'en' ? 'FR' : 'EN';
   document.getElementById('waFloat').href = waLink(t('msg.float'));
   try { localStorage.setItem('hc-lang', lang); } catch (_) { /* storage unavailable */ }
+  document.dispatchEvent(new CustomEvent('langchange', { detail: lang }));
 }
 
 /* ---------- Booking form ---------- */
@@ -210,15 +229,17 @@ form.addEventListener('input', (e) => {
 
 serviceSelect.addEventListener('change', showServiceFields);
 
-// "Book now" buttons on service cards pre-select the service.
+// Pre-select a service (and optionally a country), then jump to the form.
+function startBooking(service, country) {
+  serviceSelect.value = service;
+  showServiceFields();
+  if (country) document.getElementById('country').value = country;
+  document.getElementById('book').scrollIntoView({ behavior: 'smooth' });
+  setTimeout(() => document.getElementById('name').focus({ preventScroll: true }), 400);
+}
+
 document.querySelectorAll('[data-book]').forEach((btn) => {
-  btn.addEventListener('click', () => {
-    serviceSelect.value = btn.dataset.book;
-    showServiceFields();
-    if (btn.dataset.country) document.getElementById('country').value = btn.dataset.country;
-    document.getElementById('book').scrollIntoView({ behavior: 'smooth' });
-    setTimeout(() => document.getElementById('name').focus({ preventScroll: true }), 400);
-  });
+  btn.addEventListener('click', () => startBooking(btn.dataset.book, btn.dataset.country));
 });
 
 // No past dates.
