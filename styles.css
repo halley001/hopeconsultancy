@@ -134,8 +134,20 @@ a { color: var(--green-dark); }
 .site-footer { background: var(--purple); color: #ddd8ee; padding: 24px 0; }
 .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
 .footer-inner p { margin: 0; }
-.footer-links { display: flex; gap: 16px; }
-.footer-links a { color: #fff; }
+.footer-links { display: flex; gap: 14px; }
+.footer-links a { color: #fff; display: inline-flex; width: 24px; height: 24px; opacity: .85; }
+.footer-links a:hover { opacity: 1; }
+.footer-links svg { width: 100%; height: 100%; }
+
+.follow-title { margin: 28px 0 12px; color: var(--purple); }
+.socials { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.socials a {
+  display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px 8px 10px;
+  border: 1px solid var(--line); border-radius: 999px; background: #fff;
+  color: var(--purple); text-decoration: none; font-weight: 600; font-size: .95rem;
+}
+.socials a:hover { border-color: var(--green); color: var(--green-dark); }
+.socials svg { width: 20px; height: 20px; flex: none; }
 
 /* Floating WhatsApp button */
 .wa-float {
@@ -231,6 +243,7 @@ a { color: var(--green-dark); }
 }
 
 @media (max-width: 640px) {
+  .site-footer { padding-bottom: 92px; } /* keep icons clear of the floating WhatsApp button */
   .flap { font-size: .85rem; min-width: .95em; }
   .board-row { grid-template-columns: 26px 1fr auto; column-gap: 8px; }
   .board-status { font-size: .75rem; }
