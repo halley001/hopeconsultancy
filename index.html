@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hope Consultancy | Travel, Visas & Bookings</title>
+  <meta name="description" content="Hope Consultancy – flight bookings, car rentals, study, work and visit visa assistance, and scholarships. Offices in Buea, Douala and Yaoundé, Cameroon. Book on WhatsApp.">
+  <link rel="icon" type="image/png" href="img/logo.png">
+  <meta property="og:image" content="img/logo.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Hope Consultancy home">
+        <img src="img/logo.png" alt="" class="brand-logo" width="44" height="44">
+        <span class="brand-name">Hope <strong>Consultancy</strong></span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#offers" data-i18n="nav.offers">Offers</a>
+        <a href="#book" data-i18n="nav.book">Book</a>
+        <a href="#offices" data-i18n="nav.offices">Offices</a>
+      </nav>
+      <button type="button" class="lang-toggle" id="langToggle" aria-label="Switch language">FR</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <p class="tagline" data-i18n="hero.tagline">Escape into a world of possibilities</p>
+          <h1 data-i18n="hero.title">Your journey, made effortless.</h1>
+          <p class="lead" data-i18n="hero.lead">Flight tickets, car rentals, study, work and visit visa assistance, and scholarship guidance – with personal support at every step.</p>
+          <div class="hero-actions">
+            <a href="#book" class="btn btn-primary" data-i18n="hero.cta">Book on WhatsApp</a>
+            <a href="#services" class="btn btn-ghost" data-i18n="hero.secondary">See our services</a>
+          </div>
+          <p class="hero-note" data-i18n="hero.note">Offices in Buea, Douala and Yaoundé · English & French</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <h2 data-i18n="services.title">What we do</h2>
+        <div class="cards">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">✈️</div>
+            <h3 data-i18n="svc.flight">Flight booking</h3>
+            <p data-i18n="svc.flight.desc">Local and international tickets at the best available fares.</p>
+            <button type="button" class="btn btn-small" data-book="flight" data-i18n="card.book">Book now</button>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🚗</div>
+            <h3 data-i18n="svc.car">Car rental</h3>
+            <p data-i18n="svc.car.desc">Reliable cars for city trips, airport transfers and travel between cities.</p>
+            <button type="button" class="btn btn-small" data-book="car" data-i18n="card.book">Book now</button>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🎓</div>
+            <h3 data-i18n="svc.study">Study visa</h3>
+            <p data-i18n="svc.study.desc">Admission and student visa application support.</p>
+            <button type="button" class="btn btn-small" data-book="study" data-i18n="card.book">Book now</button>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">💼</div>
+            <h3 data-i18n="svc.work">Work visa</h3>
+            <p data-i18n="svc.work.desc">Guidance through work visa applications and documents.</p>
+            <button type="button" class="btn btn-small" data-book="work" data-i18n="card.book">Book now</button>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🌍</div>
+            <h3 data-i18n="svc.visit">Visit visa</h3>
+            <p data-i18n="svc.visit.desc">Tourist and family visit visa applications, prepared properly.</p>
+            <button type="button" class="btn btn-small" data-book="visit" data-i18n="card.book">Book now</button>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🏅</div>
+            <h3 data-i18n="svc.scholarship">Scholarships</h3>
+            <p data-i18n="svc.scholarship.desc">Help finding and applying for funded scholarships abroad.</p>
+            <button type="button" class="btn btn-small" data-book="scholarship" data-i18n="card.book">Book now</button>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🏨</div>
+            <h3 data-i18n="svc.hotel">Hotel reservation</h3>
+            <p data-i18n="svc.hotel.desc">Hotels booked for your trip, at home or abroad.</p>
+            <button type="button" class="btn btn-small" data-book="hotel" data-i18n="card.book">Book now</button>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🛬</div>
+            <h3 data-i18n="svc.pickup">Airport pickup</h3>
+            <p data-i18n="svc.pickup.desc">A driver waiting for you when you land.</p>
+            <button type="button" class="btn btn-small" data-book="pickup" data-i18n="card.book">Book now</button>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🧳</div>
+            <h3 data-i18n="svc.tour">Travel & tours</h3>
+            <p data-i18n="svc.tour.desc">Holiday packages such as Dubai, planned from start to finish.</p>
+            <button type="button" class="btn btn-small" data-book="tour" data-i18n="card.book">Book now</button>
+          </article>
+        </div>
+        <h3 class="dest-title" data-i18n="dest.title">Popular destinations</h3>
+        <ul class="destinations">
+          <li>🇹🇷 <span data-i18n="dest.turkey">Turkey – tourist & business visa</span></li>
+          <li>🇦🇪 <span data-i18n="dest.dubai">Dubai – visit packages</span></li>
+          <li>🇬🇧 <span data-i18n="dest.uk">United Kingdom – study & scholarships</span></li>
+          <li>🇨🇦 <span data-i18n="dest.canada">Canada – visitor visa</span></li>
+          <li>🇧🇾 <span data-i18n="dest.belarus">Belarus – work visa</span></li>
+          <li>🇱🇺 <span data-i18n="dest.luxembourg">Luxembourg – work visa</span></li>
+          <li>🇪🇺 <span data-i18n="dest.schengen">Schengen countries – work visa</span></li>
+        </ul>
+        <p class="disclaimer" data-i18n="disclaimer">We do not issue visas. Visas are issued only by embassies and consulates; we help you prepare and submit your application.</p>
+      </div>
+    </section>
+
+    <section id="offers" class="section section-alt">
+      <div class="container">
+        <h2 data-i18n="offers.title">Current offers</h2>
+        <div class="offers">
+          <figure class="offer">
+            <img src="img/web/offer-luxembourg.jpg" alt="Luxembourg work visa: driver, cashier, sales and factory jobs, 3–6 months processing" loading="lazy" width="800" height="828">
+            <button type="button" class="btn btn-small" data-book="work" data-country="Luxembourg" data-i18n="offers.ask">Ask about this offer</button>
+          </figure>
+          <figure class="offer">
+            <img src="img/web/offer-work-visas.jpg" alt="Canada, Schengen and UK work visas available, direct employment" loading="lazy" width="800" height="853">
+            <button type="button" class="btn btn-small" data-book="work" data-country="Canada / Schengen / UK" data-i18n="offers.ask">Ask about this offer</button>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="book" class="section">
+      <div class="container narrow">
+        <h2 data-i18n="book.title">Book on WhatsApp</h2>
+        <p class="muted" data-i18n="book.lead">Fill in the form and tap the button. WhatsApp opens with your request ready to send, and our team replies to confirm.</p>
+
+        <form id="bookingForm" class="form" novalidate>
+          <div class="field">
+            <label for="service" data-i18n="f.service">Service</label>
+            <select id="service" name="service" required>
+              <option value="" data-i18n="f.choose">Choose a service</option>
+              <option value="flight" data-i18n="svc.flight">Flight booking</option>
+              <option value="car" data-i18n="svc.car">Car rental</option>
+              <option value="study" data-i18n="svc.study">Study visa</option>
+              <option value="work" data-i18n="svc.work">Work visa</option>
+              <option value="visit" data-i18n="svc.visit">Visit visa</option>
+              <option value="scholarship" data-i18n="svc.scholarship">Scholarships</option>
+              <option value="hotel" data-i18n="svc.hotel">Hotel reservation</option>
+              <option value="pickup" data-i18n="svc.pickup">Airport pickup</option>
+              <option value="tour" data-i18n="svc.tour">Travel & tours</option>
+            </select>
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label for="name" data-i18n="f.name">Full name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="office" data-i18n="f.office">Nearest office</label>
+              <select id="office" name="office">
+                <option value="Buea">Buea</option>
+                <option value="Douala">Douala</option>
+                <option value="Yaoundé">Yaoundé</option>
+              </select>
+            </div>
+          </div>
+
+          <fieldset data-for="flight" hidden disabled>
+            <div class="row">
+              <div class="field"><label for="from" data-i18n="f.from">From</label><input id="from" name="from" type="text" required></div>
+              <div class="field"><label for="to" data-i18n="f.to">To</label><input id="to" name="to" type="text" required></div>
+            </div>
+            <div class="row">
+              <div class="field"><label for="depart" data-i18n="f.depart">Departure date</label><input id="depart" name="depart" type="date" required></div>
+              <div class="field"><label for="return" data-i18n="f.returnOpt">Return date (optional)</label><input id="return" name="return" type="date"></div>
+            </div>
+            <div class="field"><label for="passengers" data-i18n="f.passengers">Passengers</label><input id="passengers" name="passengers" type="number" min="1" max="20" value="1" required></div>
+          </fieldset>
+
+          <fieldset data-for="car" hidden disabled>
+            <div class="field"><label for="pickupCity" data-i18n="f.pickupCity">Pick-up city</label><input id="pickupCity" name="pickupCity" type="text" required></div>
+            <div class="row">
+              <div class="field"><label for="pickupDate" data-i18n="f.pickupDate">Pick-up date</label><input id="pickupDate" name="pickupDate" type="date" required></div>
+              <div class="field"><label for="dropoffDate" data-i18n="f.dropoffDate">Return date</label><input id="dropoffDate" name="dropoffDate" type="date" required></div>
+            </div>
+          </fieldset>
+
+          <fieldset data-for="hotel" hidden disabled>
+            <div class="row">
+              <div class="field"><label for="hotelCity" data-i18n="f.hotelCity">City</label><input id="hotelCity" name="hotelCity" type="text" required></div>
+              <div class="field"><label for="guests" data-i18n="f.guests">Guests</label><input id="guests" name="guests" type="number" min="1" max="20" value="1" required></div>
+            </div>
+            <div class="row">
+              <div class="field"><label for="checkIn" data-i18n="f.checkIn">Check-in</label><input id="checkIn" name="checkIn" type="date" required></div>
+              <div class="field"><label for="checkOut" data-i18n="f.checkOut">Check-out</label><input id="checkOut" name="checkOut" type="date" required></div>
+            </div>
+          </fieldset>
+
+          <fieldset data-for="pickup" hidden disabled>
+            <div class="row">
+              <div class="field"><label for="airport" data-i18n="f.airport">Airport</label><input id="airport" name="airport" type="text" list="airports" required></div>
+              <div class="field"><label for="arrival" data-i18n="f.arrival">Arrival date and time</label><input id="arrival" name="arrival" type="datetime-local" required></div>
+            </div>
+            <div class="field"><label for="flightNo" data-i18n="f.flightNo">Flight number (optional)</label><input id="flightNo" name="flightNo" type="text"></div>
+            <datalist id="airports">
+              <option value="Douala (DLA)"></option>
+              <option value="Yaoundé Nsimalen (NSI)"></option>
+            </datalist>
+          </fieldset>
+
+          <fieldset data-for="study work visit tour" hidden disabled>
+            <div class="row">
+              <div class="field"><label for="country" data-i18n="f.country">Destination country</label><input id="country" name="country" type="text" required></div>
+              <div class="field"><label for="travelDate" data-i18n="f.travelDate">Planned travel date (optional)</label><input id="travelDate" name="travelDate" type="month"></div>
+            </div>
+          </fieldset>
+
+          <fieldset data-for="scholarship" hidden disabled>
+            <div class="row">
+              <div class="field"><label for="schCountry" data-i18n="f.schCountry">Country of interest</label><input id="schCountry" name="schCountry" type="text" required></div>
+              <div class="field">
+                <label for="level" data-i18n="f.level">Level of study</label>
+                <select id="level" name="level" required>
+                  <option value="" data-i18n="f.choose2">Choose</option>
+                  <option data-i18n="lvl.bachelor">Bachelor's</option>
+                  <option data-i18n="lvl.master">Master's</option>
+                  <option data-i18n="lvl.phd">PhD</option>
+                </select>
+              </div>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label for="notes" data-i18n="f.notes">Anything else? (optional)</label>
+            <textarea id="notes" name="notes" rows="3"></textarea>
+          </div>
+
+          <p class="form-error" id="formError" role="alert" hidden data-i18n="f.error">Please fill in the highlighted fields.</p>
+
+          <button type="submit" class="btn btn-primary btn-block">
+            <span aria-hidden="true">💬</span> <span data-i18n="f.submit">Send request on WhatsApp</span>
+          </button>
+          <p class="muted small" data-i18n="f.privacy">Your details go only to Hope Consultancy through WhatsApp. Nothing is stored on this website.</p>
+        </form>
+      </div>
+    </section>
+
+    <section id="offices" class="section section-alt">
+      <div class="container">
+        <h2 data-i18n="offices.title">Our offices</h2>
+        <img class="office-photo" src="img/web/office.jpg" alt="Hope Consultancy staff at work in the Buea office" loading="lazy" width="1200" height="900">
+        <div class="offices">
+          <div class="office">
+            <h3>Buea</h3>
+            <p data-i18n="offices.hq">Head office</p>
+            <p class="muted">Tim Bookshop Building, Street 2 Junction<br>Great Soppo, Buea</p>
+          </div>
+          <div class="office"><h3>Douala</h3></div>
+          <div class="office"><h3>Yaoundé</h3></div>
+        </div>
+        <ul class="contact-list">
+          <li><span data-i18n="offices.wa">WhatsApp:</span>
+            <a href="https://wa.me/237694512498" target="_blank" rel="noopener">+237 694 51 24 98</a></li>
+          <li><span data-i18n="offices.call">Call:</span>
+            <a href="tel:+237698512498">+237 698 51 24 98</a> ·
+            <a href="tel:+237675194906">+237 675 19 49 06</a> ·
+            <a href="tel:+237691653207">+237 691 65 32 07</a> ·
+            <a href="tel:+237650083391">+237 650 08 33 91</a></li>
+          <li><span data-i18n="offices.email">Email:</span>
+            <a href="mailto:hopeconsultancy2024@gmail.com">hopeconsultancy2024@gmail.com</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Hope Consultancy</p>
+      <p class="footer-links">
+        <a href="https://www.facebook.com/p/Hope-Consultancy-61561418797993/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/hopec.onsultancy/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.tiktok.com/@hope.consultancy" target="_blank" rel="noopener">TikTok</a>
+      </p>
+    </div>
+  </footer>
+
+  <a class="wa-float" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
+
+  <script src="app.js"></script>
+</body>
+</html>
